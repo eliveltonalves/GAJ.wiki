@@ -1,8 +1,6 @@
 Projeto:
 GAJ - Gestor de Acompanhamento Juridico
-<body>
-<botton/>
-<body/>
+
 Equipe:
 Elivelton
 Tiago
@@ -17,3 +15,6 @@ Papeis:
 Scrum Master - Elivelton
 PIO - Tiago
 Equipe de Programação - elivelton, Tiago, Orlean, Kennedy, João
+<body>
+<botton/>
+<body/>
