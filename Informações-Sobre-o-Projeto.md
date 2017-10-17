@@ -1,20 +1,20 @@
-Projeto:
-GAJ - Gestor de Acompanhamento Juridico
+# *** Projeto:**
+*_ GAJ - Gestor de Acompanhamento Juridico_
 
-Equipe:
-Elivelton.
-Tiago.
-Kennedy.
-João.
-Orlean.
+# *** Equipe:**
+_* Elivelton_
+_* Tiago_
+_* Kennedy_
+_* João> ``_
+_* Orlean_
 
-Metodologia:
-Uso, adaptativo, do Scrum, para melhor se adequar as necessidades da equipe
+# *** Metodologia:**
+_* Uso, adaptativo, do Scrum, para melhor se adequar as necessidades da equipe_
 
-Papeis:
-Scrum Master - Elivelton
-PIO - Tiago
-Equipe de Programação - elivelton, Tiago, Orlean, Kennedy, João
+# *** Papeis:**
+_* Scrum Master - Elivelton_
+_* PIO - Tiago_
+_* Equipe de Programação - elivelton, Tiago, Orlean, Kennedy, João_
 
 
 
